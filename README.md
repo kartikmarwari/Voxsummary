@@ -5,7 +5,7 @@ Turn any meeting, call, interview, or video into a transcript, a summary, extrac
 Works with:
 - **YouTube URLs** — webinars, interviews, lectures, conference talks
 - **Uploaded recordings** — Google Meet / Zoom / Teams exports, voice memos, podcast files (`.mp3`, `.wav`, `.m4a`, `.mp4`, `.mov`, `.mkv`)
-- **Local file paths** — anything already on disk
+- **Local file paths** — anything already on disk.
 
 Supports **English** and **Hinglish** (Hindi-English mixed) audio.
 
